@@ -1,0 +1,162 @@
+# Ejemplos de Funciones para Probar en el Simulador
+
+## Funciones Polinomiales
+
+### 1. Función cúbica simple
+**Función:** `x**3 - 4*x + 2`
+- **Bisección:** Intervalo [-3, 0], Tolerancia: 1e-6
+- **Newton-Raphson:** x0 = -2
+- **Secante:** x0 = -3, x1 = -2
+- **Raíz esperada:** ≈ -2.214
+
+### 2. Parábola desplazada
+**Función:** `x**2 - 4`
+- **Bisección:** Intervalo [1, 3], Tolerancia: 1e-6
+- **Newton-Raphson:** x0 = 1
+- **Secante:** x0 = 1, x1 = 3
+- **Raíz esperada:** ≈ 2.0
+
+### 3. Polinomio de grado 4
+**Función:** `x**4 - 3*x**3 + x - 1`
+- **Bisección:** Intervalo [1, 2], Tolerancia: 1e-6
+- **Newton-Raphson:** x0 = 1.5
+- **Secante:** x0 = 1, x1 = 2
+- **Raíz esperada:** ≈ 1.465
+
+## Funciones Trigonométricas
+
+### 4. Seno desplazado
+**Función:** `sin(x) - x/2`
+- **Bisección:** Intervalo [1, 2], Tolerancia: 1e-6
+- **Newton-Raphson:** x0 = 1.5
+- **Secante:** x0 = 1, x1 = 2
+- **Raíz esperada:** ≈ 1.896
+
+### 5. Coseno menos constante
+**Función:** `cos(x) - x`
+- **Bisección:** Intervalo [0, 1], Tolerancia: 1e-6
+- **Newton-Raphson:** x0 = 0.5
+- **Secante:** x0 = 0, x1 = 1
+- **Raíz esperada:** ≈ 0.739
+
+### 6. Tangente polinomial
+**Función:** `tan(x) - x - 1`
+- **Bisección:** Intervalo [0.5, 1.5], Tolerancia: 1e-6
+- **Newton-Raphson:** x0 = 1
+- **Secante:** x0 = 0.5, x1 = 1.5
+- **Raíz esperada:** ≈ 1.077
+
+## Funciones Exponenciales y Logarítmicas
+
+### 7. Exponencial menos lineal
+**Función:** `exp(x) - 3`
+- **Bisección:** Intervalo [0, 2], Tolerancia: 1e-6
+- **Newton-Raphson:** x0 = 1
+- **Secante:** x0 = 0, x1 = 2
+- **Raíz esperada:** ≈ 1.099
+
+### 8. Exponencial menos cuadrática
+**Función:** `exp(x) - x**2 - 2`
+- **Bisección:** Intervalo [-1, 0], Tolerancia: 1e-6
+- **Newton-Raphson:** x0 = -0.5
+- **Secante:** x0 = -1, x1 = 0
+- **Raíz esperada:** ≈ -0.703
+
+### 9. Logaritmo más lineal
+**Función:** `log(x) + x - 2`
+- **Bisección:** Intervalo [1, 2], Tolerancia: 1e-6
+- **Newton-Raphson:** x0 = 1.5
+- **Secante:** x0 = 1, x1 = 2
+- **Raíz esperada:** ≈ 1.557
+
+## Funciones Combinadas
+
+### 10. Exponencial trigonométrica
+**Función:** `exp(-x) - sin(x)`
+- **Bisección:** Intervalo [0, 1], Tolerancia: 1e-6
+- **Newton-Raphson:** x0 = 0.5
+- **Secante:** x0 = 0, x1 = 1
+- **Raíz esperada:** ≈ 0.589
+
+### 11. Raíz cúbica menos lineal
+**Función:** `x**(1/3) - 1/x`
+- **Bisección:** Intervalo [0.5, 2], Tolerancia: 1e-6
+- **Newton-Raphson:** x0 = 1
+- **Secante:** x0 = 0.5, x1 = 2
+- **Raíz esperada:** ≈ 1.0
+
+### 12. Combinación compleja
+**Función:** `x**3 - 2*x - 5`
+- **Bisección:** Intervalo [2, 3], Tolerancia: 1e-6
+- **Newton-Raphson:** x0 = 2.5
+- **Secante:** x0 = 2, x1 = 3
+- **Raíz esperada:** ≈ 2.095
+
+## Funciones con Raíces Múltiples
+
+### 13. Parábola centrada
+**Función:** `x**2 - 6*x + 9`
+- **Bisección:** Intervalo [2, 4], Tolerancia: 1e-6
+- **Newton-Raphson:** x0 = 4 (puede tener problemas por raíz doble)
+- **Secante:** x0 = 2, x1 = 4
+- **Raíz esperada:** ≈ 3.0 (raíz doble)
+
+### 14. Cúbica con raíz múltiple
+**Función:** `(x - 2)**3`
+- **Bisección:** Intervalo [1, 3], Tolerancia: 1e-6
+- **Newton-Raphson:** x0 = 1 (convergencia lenta)
+- **Secante:** x0 = 1, x1 = 3
+- **Raíz esperada:** ≈ 2.0 (raíz triple)
+
+## Funciones Desafiantes
+
+### 15. Oscilación amortiguada
+**Función:** `x*exp(-x) - 0.1`
+- **Bisección:** Intervalo [0, 1], Tolerancia: 1e-6
+- **Newton-Raphson:** x0 = 0.5
+- **Secante:** x0 = 0, x1 = 1
+- **Raíz esperada:** ≈ 0.111
+
+### 16. Función racional
+**Función:** `1/x - x + 1`
+- **Bisección:** Intervalo [0.5, 2], Tolerancia: 1e-6
+- **Newton-Raphson:** x0 = 1.5
+- **Secante:** x0 = 0.5, x1 = 2
+- **Raíz esperada:** ≈ 1.618 (número áureo!)
+
+### 17. Combinación exponencial-polinomial
+**Función:** `x**3 - exp(x)`
+- **Bisección:** Intervalo [-1, 0], Tolerancia: 1e-6
+- **Newton-Raphson:** x0 = -0.5
+- **Secante:** x0 = -1, x1 = 0
+- **Raíz esperada:** ≈ -0.459
+
+## Recomendaciones de Uso
+
+### Para Bisección:
+- Asegúrate de que f(a) y f(b) tengan signos opuestos
+- Usa intervalos amplios si no conoces la ubicación exacta de la raíz
+- Es el método más seguro pero el más lento
+
+### Para Newton-Raphson:
+- Necesitas una buena aproximación inicial
+- Es muy rápido cuando converge
+- Puede fallar si la derivada es cero o muy pequeña
+
+### Para Secante:
+- Buen compromiso entre velocidad y robustez
+- No necesitas calcular derivadas manualmente
+- Requiere dos aproximaciones iniciales
+
+### Para Integración:
+- Usa más subintervalos (n > 50) para mayor precisión
+- El trapecio es generalmente más preciso que el rectángulo
+- Si la función es muy irregular, aumenta n
+
+## Notas Importantes
+
+1. **Sintaxis de Python:** Usa `**` para potencias, no `^`
+2. **Funciones disponibles:** sin, cos, tan, exp, log, sqrt, pi, e
+3. **Paréntesis:** Siempre usa paréntesis para claridad: `sin(x)` no `sinx`
+4. **División:** Usa `/` para división decimal
+5. **Raíces:** `x**(1/3)` para raíz cúbica, `sqrt(x)` para raíz cuadrada
